@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  proverka:
+  tests:
     name: Проверка сайта
     runs-on: ubuntu-24.04
     steps:
@@ -33,6 +33,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Снимок страницы
-          path: результаты/
+          path: artifacts/
           if-no-files-found: ignore
-
